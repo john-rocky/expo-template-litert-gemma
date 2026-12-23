@@ -104,11 +104,11 @@ Earlier versions, with react-native-litert-lm 0.8.1:
   on the form in the table, a suggested prompt, a typed question, Reset, then one tap on a suggested prompt with the
   keyboard still open, a later launch that loads from the phone, and replies drawn from their Markdown.
 - 2026-10-21, template 0.1.3, Pixel 8a: `npx expo run:android --variant release` built the release build (the
-  command's install step talked to a stand-in for `adb`, not to a phone), and the same command with
+  command's install step did not reach a phone), and the same command with
   `--device <serial> --binary <that APK> --no-bundler` installed and opened it on the Pixel. The app downloaded the
   model, loaded it and drew a reply from its Markdown.
-- 2026-10-21, the chat that a coding agent added to a new blank Expo app by following an earlier draft of
-  `skills/add-on-device-gemma-chat/SKILL.md` (before the edits in 0.1.5), Pixel 8a: the download, the load on the GPU
+- 2026-10-21, the chat that a coding agent added to a new blank Expo app by following
+  `skills/add-on-device-gemma-chat/SKILL.md` as it was before the edits in 0.1.5, Pixel 8a: the download, the load on the GPU
   file, and a reply drawn from its Markdown.
 - 2026-10-20, template 0.1.2, Pixel 8a: Reset, then one tap on a suggested prompt with the keyboard open, and the
   screen after a failed download (HTTP 404, with Retry on it; that screen's code is the same in 0.1.5).
@@ -162,9 +162,8 @@ react-native-litert-lm's documentation says only a paid Apple Developer account 
    for the App ID on developer.apple.com and build again. (How the site names them was not checked.)
 
 Not verified: `npx expo run:ios` itself and these two steps with an App ID of your own. The iPhone build we checked
-was made with xcodebuild from the Xcode project that `npx expo prebuild` generates for this app, signed with an App
-ID and team borrowed from another project, with that project's AppDelegate/SceneDelegate (a workaround for the
-borrowed identifier), and driven by launch arguments rather than taps.
+was made with xcodebuild from the Xcode project that `npx expo prebuild` generates for this app, signed with a different App
+ID and team, with the AppDelegate/SceneDelegate that goes with that identifier (a workaround), and driven by launch arguments rather than taps.
 
 Android needs no signing setup for a local release build: `npx expo run:android --variant release` signs with the
 debug key. Before publishing, set up your own upload key ([Expo docs](https://docs.expo.dev/app-signing/app-credentials/)).

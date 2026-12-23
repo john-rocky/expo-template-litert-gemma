@@ -50,7 +50,7 @@ The app downloads these files at a fixed Hub revision, so a later change on the 
 
 react-native-litert-lm's [documentation](https://github.com/hung-yueh/react-native-litert-lm#ios-entitlements) says a model over about 2 GB needs the Extended Virtual Addressing entitlement, so `app.json` turns it on, along with Increased Memory Limit. It also says only a paid Apple Developer account can sign an app with them.
 
-In `app.json`, set `expo.ios.bundleIdentifier` to an identifier of yours and add `"appleTeamId": "<your team ID>"` next to it. Then run `npx expo prebuild` and build the Xcode project it generates. My iPhone build came from that generated project, but it was signed with an App ID borrowed from another project, so I have not verified these two `app.json` settings. [The details](https://github.com/john-rocky/expo-template-litert-gemma/blob/main/docs/details.md#iphone-your-own-app-id) name the entitlements.
+In `app.json`, set `expo.ios.bundleIdentifier` to an identifier of yours and add `"appleTeamId": "<your team ID>"` next to it. Then run `npx expo prebuild` and build the Xcode project it generates. My iPhone build came from that generated project, but it was signed with a different App ID, so I have not verified these two `app.json` settings. [The details](https://github.com/john-rocky/expo-template-litert-gemma/blob/main/docs/details.md#iphone-your-own-app-id) name the entitlements.
 
 ## Files
 

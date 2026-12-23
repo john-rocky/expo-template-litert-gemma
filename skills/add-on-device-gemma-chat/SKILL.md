@@ -13,7 +13,7 @@ replies drawn from their Markdown, Reset, a later launch that loads from the pho
 SHA-256 does not match and for a download URL that answers HTTP 404. On Android, only the start of the release build
 ran (Pixel 8a). With react-native-litert-lm 0.8.1, the template was checked on a Pixel 8a, a Galaxy S26 and an
 iPhone 18 Pro (2026-10-20 to 2026-10-23), and a chat that a coding agent added to a new blank Expo app by following an earlier
-draft of this file downloaded the model, loaded it and drew a reply from its Markdown on a Pixel 8a (2026-10-21).
+version of this file downloaded the model, loaded it and drew a reply from its Markdown on a Pixel 8a (2026-10-21).
 Everything the steps need is in this file.
 
 ## Steps
